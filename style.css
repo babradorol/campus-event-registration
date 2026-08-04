@@ -118,3 +118,29 @@ articles{
 
 
 }
+/*focus and design*/
+input:focus,
+select:focus,
+textarea:focus{
+    border: 2px solid blue;
+    outline: none;
+
+}
+@media (max-design:770px){
+    main{
+        width:95%;
+    }
+    nav li{
+        display:block;
+        margin: 10px 0;
+    }
+    input,select,textarea,button{
+        width:100%;
+    }
+    section a{
+        display:block;
+        text-align: center;
+
+    }
+    
+}
