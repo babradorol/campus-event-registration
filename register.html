@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register for Event</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+<header>
+
+    <h1>Event Registration Form</h1>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="register.html">
+                    Register
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+</header>
+
+
+
+<main>
+
+<section>
+
+<h2>Student Registration</h2>
+
+
+<form action="process.php" method="POST">
+
+
+    <label for="fullname">
+        Full Name:
+    </label>
+
+    <input 
+        type="text" 
+        id="fullname" 
+        name="fullname"
+        required
+    >
+
+
+
+    <label for="email">
+        Email Address:
+    </label>
+
+    <input 
+        type="email"
+        id="email"
+        name="email"
+        required
+    >
+
+
+
+    <label for="studentid">
+        Student ID:
+    </label>
+
+    <input
+        type="text"
+        id="studentid"
+        name="studentid"
+        required
+    >
+
+
+
+    <label for="event">
+        Select Event:
+    </label>
+
+    <select 
+        id="event"
+        name="event"
+        required
+    >
+
+        <option value="">
+            Choose an event
+        </option>
+
+        <option value="technology">
+            Technology Workshop
+        </option>
+
+        <option value="career">
+            Career Development Seminar
+        </option>
+
+        <option value="sports">
+            Sports Day
+        </option>
+
+    </select>
+
+
+
+    <button type="submit">
+        Register
+    </button>
+
+
+</form>
+
+
+</section>
+
+</main>
+
+
+
+<footer>
+
+<p>
+&copy; 2026 Campus Event Registration System
+</p>
+
+</footer>
+
+
+</body>
+
+</html>
