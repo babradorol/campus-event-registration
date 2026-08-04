@@ -58,3 +58,30 @@ nav a{
 nav a:hover{
     text-decoration: underline;
 }
+/*Registration Form*/
+form{
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+}
+label{
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+input,select,textarea{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    margin-top: 5px;
+    border: 1px solid gray;
+
+}
+fieldset{
+    margin-top: 15px;
+    margin-bottom: 15px;
+
+}
+legend{
+    font-weight: bold;
+}
