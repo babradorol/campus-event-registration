@@ -36,10 +36,10 @@
 
 
 <main>
+<section aria-labelledby="registration-heading"></section>
 
-<section>
 
-<h2>Student Registration</h2>
+<h2 id="registration-heading">Student Registration</h2>
 
 
 <form action="process.php" method="POST">
@@ -109,12 +109,75 @@
         <option value="sports">
             Sports Day
         </option>
+        <label for="phone">
+    Phone Number:
+</label>
+
+<input 
+    type="tel"
+    id="phone"
+    name="phone"
+    required
+>
+
+
+<label for="event-date">
+    Event Date:
+</label>
+
+<input
+    type="date"
+    id="event-date"
+    name="event-date"
+    required
+>
+
+
+<fieldset>
+
+<legend>Gender</legend>
+
+<input 
+    type="radio"
+    id="male"
+    name="gender"
+    value="male"
+>
+
+<label for="male">
+    Male
+</label>
+
+
+<input 
+    type="radio"
+    id="female"
+    name="gender"
+    value="female"
+>
+
+<label for="female">
+    Female
+</label>
+
+</fieldset>
+
+
+<label for="comments">
+    Additional Information:
+</label>
+
+<textarea
+    id="comments"
+    name="comments">
+</textarea>
 
     </select>
 
 
 
     <button type="submit">
+        <p id="form-message" aria-live="polite"></p>
         Register
     </button>
 
