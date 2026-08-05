@@ -19,7 +19,7 @@ main{
 
 }
 section{
-    margin: bottom 30px;
+    margin-bottom:30px;
 
 }
 h1,h2,h3{
@@ -30,7 +30,7 @@ p{
     line-height:1.5;
 }
 footer{
-    background-color:darknlue;
+    background-color:darkblue;
     color:white;
     text-align:center;
     padding:15px;
@@ -63,19 +63,29 @@ form{
     background-color: white;
     padding: 20px;
     border-radius: 5px;
+    margin-top:20px;
 }
 label{
     display: block;
     margin-top: 10px;
     font-weight: bold;
 }
-input,select,textarea{
+input[type="text"]
+input[type="email"]
+input[type="tel"]
+input[type="date"]
+,select,textarea{
     width: 100%;
     padding: 10px;
     margin-bottom: 10px;
     margin-top: 5px;
     border: 1px solid gray;
+    border-radius:5px;
+    box-sizing: border-box;
 
+}
+textarea{
+    resize:vertical;
 }
 fieldset{
     margin-top: 15px;
@@ -92,6 +102,7 @@ button{
     padding: 10px 20px;
     border:none;
     cursor: pointer;
+    border-radius:5px
 }
 button:hover{
     background-color: darkblue;
@@ -110,7 +121,7 @@ section a:hover{
     background-color: darkblue;
 
 }
-articles{
+article{
     background-color: white;
     padding:15px;
     margin-top: 15px;
@@ -126,7 +137,7 @@ textarea:focus{
     outline: none;
 
 }
-@media (max-design:770px){
+@media (max-width:770px){
     main{
         width:95%;
     }
