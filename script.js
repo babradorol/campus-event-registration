@@ -13,29 +13,21 @@ const eventDate = document.getElementById("event-date");
 const comments = document.getElementById("comments");
 const formMessage = document.getElementById("form-message");
 
-// ===============================
-// Array (Project Requirement)
-// ===============================
+
 const availableEvents = [
     "Technology Workshop",
     "Career Development Seminar",
     "Sports Day"
 ];
 
-// ===============================
-// Object (Project Requirement)
-// ===============================
+
 const organiser = {
     name: "Student Affairs Office",
     email: "events@strathmore.edu",
     location: "Strathmore University"
 };
 
-// ===============================
-// Character Counter
-// ===============================
 
-// Create a character counter below the textarea
 const counter = document.createElement("p");
 counter.textContent = "0 / 200 characters";
 comments.parentNode.insertBefore(counter, comments.nextSibling);
@@ -45,9 +37,6 @@ comments.addEventListener("input", function () {
     counter.textContent = comments.value.length + " / 200 characters";
 });
 
-// ===============================
-// Display selected event
-// ===============================
 
 event.addEventListener("change", function () {
 
@@ -59,9 +48,6 @@ event.addEventListener("change", function () {
 
 });
 
-// ===============================
-// Form Validation
-// ===============================
 
 form.addEventListener("submit", function (e) {
 
