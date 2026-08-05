@@ -1,8 +1,15 @@
 <?php
-$conn = new mysqli("localhost", "root", "", "student_system");
 
-if ($conn->connect_error) {
-    die("Connection failed: " . $conn->connect_error);
+$host = "localhost";
+$user = "root";
+$password = "";
+$database = "campus_event";
+
+$conn = mysqli_connect($host, $user, $password, $database);
+
+if (!$conn) {
+    die("Connection failed: " . mysqli_connect_error());
 }
+
 ?>
 
