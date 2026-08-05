@@ -1,7 +1,4 @@
-// ===============================
-// Campus Event Registration System
-// JavaScript - Member 3
-// ===============================
+
 
 // Select the form
 const form = document.querySelector("form");
