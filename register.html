@@ -1,219 +1,175 @@
 <!DOCTYPE html>
+
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Campus event registration form for students">
-    <title>Register for Event</title>
+    <meta name="description" content="Register for campus events at Strathmore University">
+    <title>Campus Event Registration</title>
 
-    <link rel="stylesheet" href="style.css">
+```
+<link rel="stylesheet" href="style.css">
+```
+
 </head>
-
 
 <body>
 
 <header>
+    <h1>Campus Event Registration</h1>
 
-    <h1>Event Registration Form</h1>
-    <p>
-    Please complete the form below to register for a campus event.
-</p>
+```
+<p>Register for upcoming campus events by completing the form below.</p>
 
-    <nav aria-label="Main navigation">
-        <ul>
-            <li>
-                <a href="index.html">Home</a>
-            </li>
-
-            <li>
-                <a href="register.html">
-                    Register
-                </a>
-            </li>
-        </ul>
-    </nav>
+<nav aria-label="Main navigation">
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="register.html" aria-current="page">Register</a></li>
+    </ul>
+</nav>
+```
 
 </header>
 
-
-
 <main>
-<section aria-labelledby="registration-heading"></section>
 
+```
+<section aria-labelledby="registration-heading">
 
-<h2 id="registration-heading">Student Registration</h2>
+    <h2 id="registration-heading">Student Registration Form</h2>
 
+    <p>
+        Please provide your details and select the event you would like to attend.
+    </p>
 
-<form action="process.php" method="POST">
+    <form action="process.php" method="post">
 
+        <div>
+            <label for="fullname">Full Name</label>
+            <input
+                type="text"
+                id="fullname"
+                name="fullname"
+                autocomplete="name"
+                placeholder="Enter your full name"
+                required
+            >
+        </div>
 
-    <label for="fullname">
-        Full Name:
-    </label>
+        <div>
+            <label for="email">Email Address</label>
+            <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                placeholder="Enter your email address"
+                required
+            >
+        </div>
 
-    <input 
-        type="text" 
-        id="fullname" 
-        name="fullname"
-        autocomplete="name"
-        placeholder="Enter your full name"
-        required
-    >
+        <div>
+            <label for="studentid">Student ID</label>
+            <input
+                type="text"
+                id="studentid"
+                name="studentid"
+                placeholder="Enter your student ID"
+                required
+            >
+        </div>
 
+        <div>
+            <label for="phone">Phone Number</label>
+            <input
+                type="tel"
+                id="phone"
+                name="phone"
+                autocomplete="tel"
+                placeholder="07XXXXXXXX"
+                required
+            >
+        </div>
 
+        <div>
+            <label for="event">Select Event</label>
+            <select id="event" name="event" required>
+                <option value="">Choose an event</option>
+                <option value="technology">Technology Workshop</option>
+                <option value="career">Career Development Seminar</option>
+                <option value="sports">Sports Day</option>
+            </select>
+        </div>
 
-    <label for="email">
-        Email Address:
-    </label>
+        <div>
+            <label for="event-date">Event Date</label>
+            <input
+                type="date"
+                id="event-date"
+                name="event-date"
+                required
+            >
+        </div>
 
-    <input 
-        type="email"
-        id="email"
-        name="email"
-        autocoplete="email"
-        placeholder="Enter your email address"
-        required
-    >
+        <fieldset>
+            <legend>Gender</legend>
 
+            <div>
+                <input
+                    type="radio"
+                    id="male"
+                    name="gender"
+                    value="male"
+                >
+                <label for="male">Male</label>
+            </div>
 
+            <div>
+                <input
+                    type="radio"
+                    id="female"
+                    name="gender"
+                    value="female"
+                >
+                <label for="female">Female</label>
+            </div>
 
-    <label for="studentid">
-        Student ID:
-    </label>
+            <div>
+                <input
+                    type="radio"
+                    id="prefer-not-to-say"
+                    name="gender"
+                    value="prefer-not-to-say"
+                >
+                <label for="prefer-not-to-say">Prefer not to say</label>
+            </div>
+        </fieldset>
 
-    <input
-        type="text"
-        id="studentid"
-        name="studentid"
-        autocomplete="student-id"
-        placeholder="Enter your student ID"
-        required
-    >
+        <div>
+            <label for="comments">Additional Information</label>
+            <textarea
+                id="comments"
+                name="comments"
+                rows="4"
+                placeholder="Enter any additional information"
+            ></textarea>
+        </div>
 
+        <button type="submit">Register for Event</button>
 
-
-    <label for="event">
-        Select Event:
-    </label>
-
-    <select 
-        id="event"
-        name="event"
-        required
-    >
-        <option value="">
-            Choose an event
-        </option>
-
-<label for="Phone">
-    Phone Number:
-    </label>
-<input
-    type="tel"
-    id="phone"
-    name="phone"
-    autocomplete="tel"
-    placeholder="07XXXXXXXX"
-    required
->
-
-
-<label for="event-date">
-    Event Date:
-</label>
-
-<input
-    type="date"
-    id="event-date"
-    name="event-date"
-    autocomplete="event-date"
-    placeholder="Select event date"
-    required
->
-
-<option value="">
-            Choose an event
-        </option>
-
-        <option value="technology">
-            Technology Workshop
-        </option>
-
-        <option value="career">
-            Career Development Seminar
-        </option>
-
-        <option value="sports">
-            Sports Day
-        </option>
-
-<fieldset>
-
-<legend>Gender</legend>
-
-<input 
-    type="radio"
-    id="male"
-    name="gender"
-    value="male"
->
-
-<label for="male">
-    Male
-</label>
-
-
-<input 
-    type="radio"
-    id="female"
-    name="gender"
-    value="female"
->
-
-<label for="female">
-    Female
-</label>
-
-</fieldset>
-
-
-<label for="comments">
-    Additional Information:
-</label>
-
-<textarea
-    id="comments"
-    name="comments">
-</textarea>
-
-    </select>
-
-
-
-    <button type="submit">
         <p id="form-message" aria-live="polite"></p>
-        Register
-    </button>
 
-
-</form>
-
+    </form>
 
 </section>
+```
 
 </main>
 
-
-
 <footer>
-
-<p>
-&copy; 2026 Campus Event Registration System
-</p>
-
+    <p>&copy; 2026 Campus Event Registration System</p>
 </footer>
-
 
 </body>
 
